@@ -1,11 +1,5 @@
 import "./blob.js";
-lottie.loadAnimation({
-  container: document.getElementById("heroImage"),
-  renderer: "svg",
-  loop: true,
-  autoplay: true,
-  path: "/assets/blob.json",
-});
+
 const element = document.querySelector(".heroLeft");
 
 document.addEventListener("mousemove", (e) => {
