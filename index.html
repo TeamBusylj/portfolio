@@ -5,9 +5,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+  <script type="module" src="/assets/script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.13.0/lottie.min.js"></script>
 </head>
 
 <body>
+  <header>
+
+  </header>
+  <div class="heroContent">
+    <div class="heroLeft">
+      <div class="heroTitle">Hi, I'm Tim.</div>
+      <div class="heroTitle2">Web Developer</div>
+    </div>
+    <div class="heroRight">
+      <div class="blob-stage">
+        <div class="blob-goo-wrapper" id="blob-wrapper"></div>
+      </div>
+    </div>
+
+  </div>
+  <svg style="display: none;">
+    <defs>
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  
+                0 1 0 0 0  
+                0 0 1 0 0  
+                0 0 0 22 -10" result="goo" />
+      </filter>
+    </defs>
+  </svg>
+
+
 
 </body>
 

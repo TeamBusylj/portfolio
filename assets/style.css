@@ -1,0 +1,110 @@
+:root {
+  --accent: #00ffbf;
+  --background: #090b0a;
+  --on-background: #ffffff;
+
+  --shade-0: #ffffff;
+  --shade-1: #e8e8e8;
+  --shade-2: #d1d1d1;
+  --shade-3: #bababa;
+  --shade-4: #a3a3a3;
+  --shade-5: #8c8c8c;
+  --shade-6: #757575;
+  --shade-7: #5e5e5e;
+  --shade-8: #474747;
+  --shade-9: #000000;
+}
+body {
+  background-color: var(--background);
+  color: var(--on-background);
+  margin: 0;
+}
+header {
+  height: 80px;
+  border-bottom: var(--shade-0) solid 1px;
+  position: absolute;
+  inset: 0;
+}
+.heroContent {
+  height: 100dvh;
+  width: 100dvw;
+  display: flex;
+  padding: 0 80px;
+  box-sizing: border-box;
+  user-select: none;
+}
+.heroLeft,
+.heroRight {
+  flex-basis: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s ease-out;
+  position: relative;
+}
+.heroTitle,
+.heroTitle2 {
+  font-size: 4rem;
+  color: var(--shade-0);
+  font-family: Michroma;
+}
+.heroTitle2 {
+  font-size: 2rem;
+  color: var(--shade-3);
+  font-family: Michroma;
+  transform: scale(1.3, 1);
+  transform-origin: left;
+}
+#heroImage {
+  width: 100%;
+  max-width: 50dvw;
+  filter: blur(80px);
+  scale: 0.8;
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none; /* da ne blokira klikov in označevanja teksta */
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+.blob-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  filter: blur(40px);
+  opacity: 0.85;
+}
+
+.blob-goo-wrapper {
+  width: 100%;
+  height: 100%;
+  filter: url(#goo);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  background: #00ffbe;
+  will-change: transform;
+}
+
+/* Mobilne naprave / zasloni na dotik: brez težkih filtrov, samo lahek gradient */
+@media (pointer: coarse) {
+  .blob-stage {
+    filter: none;
+    background: radial-gradient(
+      circle at 50% 50%,
+      rgba(0, 255, 190, 0.45) 0%,
+      rgba(0, 255, 190, 0) 65%
+    );
+  }
+
+  .blob-goo-wrapper {
+    display: none;
+  }
+}
