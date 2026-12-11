@@ -18,12 +18,16 @@ body {
   background-color: var(--background);
   color: var(--on-background);
   margin: 0;
+  font-family: sans-serif;
 }
 header {
   height: 80px;
   border-bottom: var(--shade-0) solid 1px;
   position: absolute;
   inset: 0;
+}
+footer {
+  height: 80px;
 }
 .heroContent {
   height: 100dvh;
@@ -86,7 +90,7 @@ body::after {
 .blob-goo-wrapper {
   width: 100%;
   height: 100%;
-  filter: url(#goo);
+  /*filter: url(#goo);*/
 }
 
 .orb {
@@ -110,4 +114,97 @@ body::after {
   .blob-goo-wrapper {
     display: none;
   }
+}
+.row {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  height: fit-content;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.projectsGrid {
+  padding: 0 80px;
+  grid-column-gap: 80px;
+  grid-row-gap: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.project {
+  padding: 16px 0;
+  flex-basis: 50%;
+}
+img.projectIcon {
+  height: 64px;
+  border-radius: 12px;
+}
+.projectTitle {
+  font-family: "Michroma";
+  font-size: 1.5rem;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  line-height: 1;
+}
+.projectSubtitle {
+  color: var(--shade-4);
+}
+a {
+  all: unset;
+  cursor: pointer;
+}
+.projecButton {
+  cursor: pointer;
+  all: unset;
+  border: var(--accent) solid 1px;
+  height: fit-content;
+  padding: 8px 16px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  align-self: center;
+  position: relative;
+  transition:
+    background-color 0.1s ease,
+    color 0.1s ease;
+}
+.projecButton > span,
+.projecButton > svg {
+  z-index: 1;
+}
+.projecButton:hover {
+  background-color: var(--accent);
+  color: var(--background);
+}
+.projecButton:active {
+  background-color: var(--accent);
+  color: var(--background);
+}
+.projecButton:active::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.4);
+  z-index: 0;
+}
+.projectDescription {
+  color: var(--shade-3);
+  margin-top: 16px;
+}
+.project {
+  padding: 16px 0;
+  flex: 1 0 50%;
+}
+h2 {
+  /* padding: 0 80px; */
+  color: var(--shade-3);
+  margin: 0 80px 20px 80px;
 }

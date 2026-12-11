@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="./assets/style.css">
+  <title>Tim Bizilj</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
-  <script type="module" src="./assets/script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <script type="module" src="./assets/js/script.js"></script>
   <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.13.0/lottie.min.js"></script>-->
 </head>
 
@@ -28,22 +28,117 @@
         <div class="blob-goo-wrapper" id="blob-wrapper"></div>
       </div>
     </div>
-
   </div>
-  <svg style="display: none;">
-    <defs>
-      <filter id="goo">
-        <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="blur" />
-        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  
-                0 1 0 0 0  
-                0 0 1 0 0  
-                0 0 0 22 -10" result="goo" />
-      </filter>
-    </defs>
-  </svg>
+  <h2>Featured projects</h2>
+  <div class="projectsGrid">
+    <div class="project" id="slomet">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/slomet.png" alt="Slomet icon"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">Slomet</div>
+            <div class="projectSubtitle">Public transport</div>
+          </div>
+          <a href="./projects/slomet.html"> <button class="projecButton"><span>More</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
 
+      </div>
+      <div class="projectDescription">Slomet is a multi-operator public transport app for Slovenia, bringing real-time bus arrivals, journey information and ticket purchasing into one simple, user-friendly interface.</div>
+    </div>
+    <div class="project" id="stevec-taroka">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/tarock.png" alt="Slomet icon"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">Števec taroka</div>
+            <div class="projectSubtitle">Tarok counter</div>
+          </div>
+          <a href="https://stevec-taroka.si" target="_blank"> <button class="projecButton"><span>Explore</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
 
+      </div>
+      <div class="projectDescription">A digital scorekeeping app for Slovenian Tarok, simplifying score tracking and calculations for players.</div>
 
+    </div>
+
+    <div class="project" id="idejalisti-projekt">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/idejalisti_dark.png" alt="Slomet icon" style="border:1px solid var(--shade-8)"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">ID Projekt</div>
+            <div class="projectSubtitle">Private project</div>
+          </div>
+          <a href="https://idejalisti.si" target="_blank"> <button class="projecButton"><span>Explore</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
+
+      </div>
+      <div class="projectDescription">A custom web application developed for managing and tracking company projects.</div>
+
+    </div>
+  </div>
+  <h2 style="margin-top: 80px;">Other projects</h2>
+  <div class="projectsGrid">
+    <div class="project" id="idejalisti">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/idejalisti.png" alt="Slomet icon"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">Idejalisti</div>
+            <div class="projectSubtitle">Videoproduction portfolio</div>
+          </div>
+          <a href="https://idejalisti.si" target="_blank"> <button class="projecButton"><span>Explore</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
+
+      </div>
+      <div class="projectDescription">Improved an existing video production company's website with UI improvements and performance optimizations.</div>
+
+    </div>
+
+    <div class="project" id="stroj">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/idejalisti.png" alt="Slomet icon"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">Chore Tracker</div>
+            <div class="projectSubtitle">Personal project</div>
+          </div>
+          <a href="https://stroj-418717.web.app/" target="_blank"> <button class="projecButton"><span>Explore</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
+
+      </div>
+      <div class="projectDescription">A simple shared household app for tracking who last completed everyday chores, with timestamps to keep everyone accountable.</div>
+
+    </div>
+    <div class="project" id="vem">
+      <div class="row">
+        <img class="projectIcon" src="./assets/img/idejalisti.png" alt="Slomet icon"></img>
+        <div class="row">
+          <div class="column">
+            <div class="projectTitle">Quiz Buzzer</div>
+            <div class="projectSubtitle">Personal project</div>
+          </div>
+          <a href="https://stroj-418717.web.app/vem.html" target="_blank"> <button class="projecButton"><span>Explore</span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="1rem" width="1rem" fill="currentColor">
+                <path d="M5.4,20L4,18.6L15.6,7H9V5H19V15H17V8.4L5.4,20Z" />
+              </svg> </button></a>
+        </div>
+
+      </div>
+      <div class="projectDescription">A real-time quiz buzzer inspired by the Slovenian TV quiz Vem!, allowing players to compete to be the first to press the button.</div>
+
+    </div>
+  </div>
+  <footer></footer>
 </body>
 
 </html>
